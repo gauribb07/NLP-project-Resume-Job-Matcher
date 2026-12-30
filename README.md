@@ -1,2 +1,11 @@
-# NLP-project-Resume-Job-Matcher
-It is a simple NLP tool that compares a resume with a job description using TF-IDE and cosine similarity. Lists important job description words that can be formed from the resume. 
+# Resume-Job Matcher
+
+A basic NLP project that compares a resume with a job description
+using TF-IDF and cosine similarity. It does not train its own model.
+
+## Run
+pip install scikit-learn
+python resume_job_matcher.py resume.txt job.txt
+
+## Output
+A similarity percentage and up to 10 job description words missing from the resume.
